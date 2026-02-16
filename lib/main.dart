@@ -23,7 +23,7 @@ class SimplePortfolioApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'Portfolio',
-       home: HomePage(),
+      home: HomePage(),
     );
   }
 }
@@ -71,7 +71,62 @@ class _HomePageState extends State<HomePage> {
           SizedBox(height: 8),
           Text(
             'BSCS 2201',
-            style: GoogleFonts.roboto(fontSize: 16, color: Colors.grey[600]),
+            style: GoogleFonts.roboto(
+              fontSize: 16,
+              color: const Color.fromARGB(255, 134, 40, 40),
+            ),
+          ),
+        ],
+      );
+    }
+    if (selectedPage == 'About') {
+      return Text(
+        '''Hi! I’m Cyril, I’m an independent and goal-driven student who enjoys learning new things and improving my skills step by step. I like working on creative and tech-related projects where I can express my ideas and challenge myself.
+
+I grew up being responsible at an early age, which helped me become disciplined and self-motivated. I believe in doing things with effort and consistency, even if progress is slow. For me, growth is all about learning, adapting, and always trying to be better than yesterday.''',
+        style: GoogleFonts.roboto(fontSize: 20, color: Colors.grey[800]),
+        textAlign: TextAlign.center,
+      );
+    }
+
+    if (selectedPage == 'Skills') {
+      return Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Text(
+            'Skills',
+            style: GoogleFonts.poppins(
+              fontSize: 20,
+              fontWeight: FontWeight.bold,
+            ),
+          ),
+          SizedBox(height: 20),
+          Text(
+            'I have experience working with Flutter and Dart for building mobile applications with clean and simple UI designs. I also use JavaScript and Python for creating functional programs and solving different coding problems. I’m continuously improving my skills by practicing, building projects, and exploring new technologies.',
+            style: GoogleFonts.roboto(fontSize: 20, color: Colors.grey[800]),
+          ),
+        ],
+      );
+    }
+    if (selectedPage == 'Contact') {
+      return Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Text(
+            'Contact',
+            style: GoogleFonts.poppins(
+              fontSize: 20,
+              fontWeight: FontWeight.bold,
+            ),
+          ),
+          SizedBox(height: 20),
+          Text(
+            'Email: cyrilalferez47@gmail.com',
+            style: GoogleFonts.roboto(fontSize: 18, color: Colors.grey[800]),
+          ),
+          Text(
+            'Phone: 0916 220 1651',
+            style: GoogleFonts.roboto(fontSize: 18, color: Colors.grey[800]),
           ),
         ],
       );
@@ -99,7 +154,7 @@ class _HomePageState extends State<HomePage> {
           'Portfolio',
           style: GoogleFonts.poppins(fontSize: 20, fontWeight: FontWeight.w600),
         ),
-        backgroundColor: Color.fromARGB(92, 28, 37, 50),
+        backgroundColor: Color.fromARGB(92, 236, 42, 42),
       ),
       drawer: Drawer(
         child: ListView(
@@ -115,7 +170,7 @@ class _HomePageState extends State<HomePage> {
                   Text(
                     'Cyril Alferez',
                     style: TextStyle(
-                      color: Color.fromARGB(255, 68, 54, 53),
+                      color: Color.fromARGB(255, 126, 20, 12),
                       fontSize: 24,
                     ),
                   ),
